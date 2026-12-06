@@ -72,11 +72,22 @@
 
 Everything profiled for 1Lookup is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/1lookup/](https://apis.io/providers/1lookup/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (14)
 
-- [1Lookup REST API](https://apis.io/apis/1lookup/1lookup-rest-api/) — RESTful API over HTTPS covering all 1Lookup products (phone/email/IP validation, fraud, enrichment, B2B data, SEO intelligence). API-key Bearer auth…
 - [1Lookup MCP Server](https://apis.io/apis/1lookup/1lookup-mcp-server/) — First-party hosted/remote MCP connector with OAuth 2.1 auth (authorization code + PKCE, dynamic client registration, single `lookup` scope) exposing 5 tools…
 - [1Lookup LLMs Index](https://apis.io/apis/1lookup/1lookup-llms-index/) — Machine-readable content indexes (llms.txt and llms-full.txt) for AI and answer engines, indexing the free tools, every product page, the comparison pages…
+- [1Lookup Account API](https://apis.io/apis/1lookup/1lookup-account-api/) — Plan, credit balance and usage.
+- [1Lookup Bulk API](https://apis.io/apis/1lookup/1lookup-bulk-api/) — Run one product over a list of inputs in the background.
+- [1Lookup Business API](https://apis.io/apis/1lookup/1lookup-business-api/) — Verify and enrich business and property records.
+- [1Lookup Content API](https://apis.io/apis/1lookup/1lookup-content-api/) — Transcribe audio and video.
+- [1Lookup Email API](https://apis.io/apis/1lookup/1lookup-email-api/) — Verify deliverability of email addresses.
+- [1Lookup Enrichment API](https://apis.io/apis/1lookup/1lookup-enrichment-api/) — Turn one identifier into a fuller contact or company record.
+- [1Lookup IP API](https://apis.io/apis/1lookup/1lookup-ip-api/) — Geolocate IP addresses and flag proxies and VPNs.
+- [1Lookup Monitoring API](https://apis.io/apis/1lookup/1lookup-monitoring-api/) — Recheck phone numbers or contacts on a schedule and record what changes.
+- [1Lookup Phone API](https://apis.io/apis/1lookup/1lookup-phone-api/) — Validate, classify and scrub phone numbers.
+- [1Lookup SEO API](https://apis.io/apis/1lookup/1lookup-seo-api/) — Search, keyword and backlink intelligence.
+- [1Lookup Social API](https://apis.io/apis/1lookup/1lookup-social-api/) — Live public social-media data.
+- [1Lookup Web API](https://apis.io/apis/1lookup/1lookup-web-api/) — Read and extract data from web pages.
 
 ### Published properties
 
@@ -93,6 +104,35 @@ Event-driven and webhook contracts.
 Model Context Protocol servers that expose the API to agents.
 
 - [mcp](https://apis.io/servers/1lookup/mcp/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [1Lookup Agentic Access](https://apis.io/agentic-access/1lookup/1lookup-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/1lookup/1lookup-account/)
+- [EmailResult](https://apis.io/schemas/1lookup/1lookup-email-result/)
+- [HlrResult](https://apis.io/schemas/1lookup/1lookup-hlr-result/)
+- [IpResult](https://apis.io/schemas/1lookup/1lookup-ip-result/)
+- [PhoneResult](https://apis.io/schemas/1lookup/1lookup-phone-result/)
+- [PhoneSpamResult](https://apis.io/schemas/1lookup/1lookup-phone-spam-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [1Lookup Context](https://apis.io/jsonld/1lookup/1lookup-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [1Lookup API Rules](https://apis.io/rules/1lookup/1lookup-rules/)
 
 #### Security (4)
 
@@ -144,10 +184,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Compliance](https://www.1lookup.io/security)
 - [Terms of service](https://www.1lookup.io/terms)
 - [Privacy policy](https://www.1lookup.io/privacy)
+- [GitHub](https://github.com/1Lookup)
 
 ## API Evangelist rating
 
-**Kin Score 65.3** — strong · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 65.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -171,7 +212,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
@@ -187,6 +228,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
